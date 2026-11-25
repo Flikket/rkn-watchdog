@@ -1,10 +1,10 @@
 Active code page: 65001
 
 Pinging 63.176.0.0 with 32 bytes of data:
-Reply from 63.176.0.0: bytes=32 time=68ms TTL=247
-Reply from 63.176.0.0: bytes=32 time=69ms TTL=247
-Reply from 63.176.0.0: bytes=32 time=68ms TTL=247
-Reply from 63.176.0.0: bytes=32 time=69ms TTL=247
+Reply from 63.176.0.0: bytes=32 time=69ms TTL=246
+Reply from 63.176.0.0: bytes=32 time=68ms TTL=246
+Reply from 63.176.0.0: bytes=32 time=68ms TTL=246
+Reply from 63.176.0.0: bytes=32 time=69ms TTL=246
 
 Ping statistics for 63.176.0.0:
     Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
@@ -13,27 +13,27 @@ Approximate round trip times in milli-seconds:
 
 Active code page: 65001
 
-Pinging discord.com [162.159.128.233] with 32 bytes of data:
-Reply from 162.159.128.233: bytes=32 time=49ms TTL=54
-Reply from 162.159.128.233: bytes=32 time=44ms TTL=54
-Reply from 162.159.128.233: bytes=32 time=54ms TTL=54
-Reply from 162.159.128.233: bytes=32 time=34ms TTL=54
+Pinging discord.com [127.126.0.11] with 32 bytes of data:
+Reply from 127.126.0.11: bytes=32 time<1ms TTL=128
+Reply from 127.126.0.11: bytes=32 time<1ms TTL=128
+Reply from 127.126.0.11: bytes=32 time<1ms TTL=128
+Reply from 127.126.0.11: bytes=32 time<1ms TTL=128
 
-Ping statistics for 162.159.128.233:
+Ping statistics for 127.126.0.11:
     Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
 Approximate round trip times in milli-seconds:
-    Minimum = 34ms, Maximum = 54ms, Average = 45ms
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
 
 Active code page: 65001
 
-Pinging youtube.com [142.251.38.110] with 32 bytes of data:
-Reply from 142.251.38.110: bytes=32 time=45ms TTL=115
-Reply from 142.251.38.110: bytes=32 time=47ms TTL=115
-Reply from 142.251.38.110: bytes=32 time=45ms TTL=115
-Reply from 142.251.38.110: bytes=32 time=45ms TTL=115
+Pinging youtube.com [127.126.0.43] with 32 bytes of data:
+Reply from 127.126.0.43: bytes=32 time<1ms TTL=128
+Reply from 127.126.0.43: bytes=32 time<1ms TTL=128
+Reply from 127.126.0.43: bytes=32 time<1ms TTL=128
+Reply from 127.126.0.43: bytes=32 time<1ms TTL=128
 
-Ping statistics for 142.251.38.110:
+Ping statistics for 127.126.0.43:
     Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
 Approximate round trip times in milli-seconds:
-    Minimum = 45ms, Maximum = 47ms, Average = 45ms
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
 
