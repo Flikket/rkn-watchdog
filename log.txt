@@ -1,8 +1,8 @@
 Active code page: 65001
 
 Pinging 63.176.0.0 with 32 bytes of data:
-Reply from 63.176.0.0: bytes=32 time=69ms TTL=246
 Reply from 63.176.0.0: bytes=32 time=68ms TTL=246
+Reply from 63.176.0.0: bytes=32 time=69ms TTL=246
 Reply from 63.176.0.0: bytes=32 time=68ms TTL=246
 Reply from 63.176.0.0: bytes=32 time=69ms TTL=246
 
@@ -13,27 +13,27 @@ Approximate round trip times in milli-seconds:
 
 Active code page: 65001
 
-Pinging discord.com [127.126.0.11] with 32 bytes of data:
-Reply from 127.126.0.11: bytes=32 time<1ms TTL=128
-Reply from 127.126.0.11: bytes=32 time<1ms TTL=128
-Reply from 127.126.0.11: bytes=32 time<1ms TTL=128
-Reply from 127.126.0.11: bytes=32 time<1ms TTL=128
+Pinging discord.com [162.159.136.232] with 32 bytes of data:
+Reply from 162.159.136.232: bytes=32 time=29ms TTL=54
+Reply from 162.159.136.232: bytes=32 time=29ms TTL=54
+Reply from 162.159.136.232: bytes=32 time=29ms TTL=54
+Reply from 162.159.136.232: bytes=32 time=29ms TTL=54
 
-Ping statistics for 127.126.0.11:
+Ping statistics for 162.159.136.232:
     Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
 Approximate round trip times in milli-seconds:
-    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+    Minimum = 29ms, Maximum = 29ms, Average = 29ms
 
 Active code page: 65001
 
-Pinging youtube.com [127.126.0.43] with 32 bytes of data:
-Reply from 127.126.0.43: bytes=32 time<1ms TTL=128
-Reply from 127.126.0.43: bytes=32 time<1ms TTL=128
-Reply from 127.126.0.43: bytes=32 time<1ms TTL=128
-Reply from 127.126.0.43: bytes=32 time<1ms TTL=128
+Pinging youtube.com [74.125.131.91] with 32 bytes of data:
+Reply from 74.125.131.91: bytes=32 time=91ms TTL=99
+Reply from 74.125.131.91: bytes=32 time=77ms TTL=99
+Reply from 74.125.131.91: bytes=32 time=80ms TTL=99
+Reply from 74.125.131.91: bytes=32 time=89ms TTL=99
 
-Ping statistics for 127.126.0.43:
+Ping statistics for 74.125.131.91:
     Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
 Approximate round trip times in milli-seconds:
-    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+    Minimum = 77ms, Maximum = 91ms, Average = 84ms
 
