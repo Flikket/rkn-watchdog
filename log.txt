@@ -1,39 +1,39 @@
 Active code page: 65001
 
 Pinging 63.176.0.0 with 32 bytes of data:
-Reply from 63.176.0.0: bytes=32 time=70ms TTL=246
-Reply from 63.176.0.0: bytes=32 time=70ms TTL=246
-Reply from 63.176.0.0: bytes=32 time=70ms TTL=246
+Reply from 63.176.0.0: bytes=32 time=68ms TTL=246
+Reply from 63.176.0.0: bytes=32 time=69ms TTL=246
+Reply from 63.176.0.0: bytes=32 time=68ms TTL=246
 Reply from 63.176.0.0: bytes=32 time=69ms TTL=246
 
 Ping statistics for 63.176.0.0:
     Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
 Approximate round trip times in milli-seconds:
-    Minimum = 69ms, Maximum = 70ms, Average = 69ms
+    Minimum = 68ms, Maximum = 69ms, Average = 68ms
 
 Active code page: 65001
 
-Pinging discord.com [162.159.136.232] with 32 bytes of data:
-Reply from 162.159.136.232: bytes=32 time=30ms TTL=54
-Reply from 162.159.136.232: bytes=32 time=30ms TTL=54
-Reply from 162.159.136.232: bytes=32 time=30ms TTL=54
-Reply from 162.159.136.232: bytes=32 time=30ms TTL=54
+Pinging discord.com [162.159.138.232] with 32 bytes of data:
+Reply from 162.159.138.232: bytes=32 time=29ms TTL=54
+Reply from 162.159.138.232: bytes=32 time=30ms TTL=54
+Reply from 162.159.138.232: bytes=32 time=30ms TTL=54
+Reply from 162.159.138.232: bytes=32 time=30ms TTL=54
 
-Ping statistics for 162.159.136.232:
+Ping statistics for 162.159.138.232:
     Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
 Approximate round trip times in milli-seconds:
-    Minimum = 30ms, Maximum = 30ms, Average = 30ms
+    Minimum = 29ms, Maximum = 30ms, Average = 29ms
 
 Active code page: 65001
 
 Pinging youtube.com [74.125.131.93] with 32 bytes of data:
-Reply from 74.125.131.93: bytes=32 time=58ms TTL=104
-Reply from 74.125.131.93: bytes=32 time=58ms TTL=104
-Reply from 74.125.131.93: bytes=32 time=58ms TTL=104
-Reply from 74.125.131.93: bytes=32 time=58ms TTL=104
+Reply from 74.125.131.93: bytes=32 time=82ms TTL=99
+Reply from 74.125.131.93: bytes=32 time=68ms TTL=99
+Reply from 74.125.131.93: bytes=32 time=66ms TTL=99
+Reply from 74.125.131.93: bytes=32 time=68ms TTL=99
 
 Ping statistics for 74.125.131.93:
     Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
 Approximate round trip times in milli-seconds:
-    Minimum = 58ms, Maximum = 58ms, Average = 58ms
+    Minimum = 66ms, Maximum = 82ms, Average = 71ms
 
