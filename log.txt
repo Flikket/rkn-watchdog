@@ -1,39 +1,37 @@
 Active code page: 65001
 
 Pinging 63.176.0.0 with 32 bytes of data:
-Reply from 63.176.0.0: bytes=32 time=72ms TTL=246
 Reply from 63.176.0.0: bytes=32 time=68ms TTL=246
-Reply from 63.176.0.0: bytes=32 time=68ms TTL=246
-Reply from 63.176.0.0: bytes=32 time=68ms TTL=246
+Reply from 63.176.0.0: bytes=32 time=69ms TTL=246
+Reply from 63.176.0.0: bytes=32 time=70ms TTL=246
+Reply from 63.176.0.0: bytes=32 time=69ms TTL=246
 
 Ping statistics for 63.176.0.0:
     Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
 Approximate round trip times in milli-seconds:
-    Minimum = 68ms, Maximum = 72ms, Average = 69ms
+    Minimum = 68ms, Maximum = 70ms, Average = 69ms
 
 Active code page: 65001
 
-Pinging discord.com [162.159.136.232] with 32 bytes of data:
-Reply from 162.159.136.232: bytes=32 time=29ms TTL=54
-Reply from 162.159.136.232: bytes=32 time=29ms TTL=54
-Reply from 162.159.136.232: bytes=32 time=29ms TTL=54
-Reply from 162.159.136.232: bytes=32 time=29ms TTL=54
+Pinging discord.com [162.159.137.232] with 32 bytes of data:
+Reply from 162.159.137.232: bytes=32 time=29ms TTL=54
+Reply from 162.159.137.232: bytes=32 time=28ms TTL=54
+Reply from 162.159.137.232: bytes=32 time=29ms TTL=54
+Reply from 162.159.137.232: bytes=32 time=29ms TTL=54
 
-Ping statistics for 162.159.136.232:
+Ping statistics for 162.159.137.232:
     Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
 Approximate round trip times in milli-seconds:
-    Minimum = 29ms, Maximum = 29ms, Average = 29ms
+    Minimum = 28ms, Maximum = 29ms, Average = 28ms
 
 Active code page: 65001
 
-Pinging youtube.com [209.85.233.136] with 32 bytes of data:
-Reply from 209.85.233.136: bytes=32 time=70ms TTL=101
-Reply from 209.85.233.136: bytes=32 time=74ms TTL=101
-Reply from 209.85.233.136: bytes=32 time=72ms TTL=101
-Reply from 209.85.233.136: bytes=32 time=72ms TTL=101
+Pinging youtube.com [209.85.233.190] with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
 
-Ping statistics for 209.85.233.136:
-    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
-Approximate round trip times in milli-seconds:
-    Minimum = 70ms, Maximum = 74ms, Average = 72ms
+Ping statistics for 209.85.233.190:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
 
