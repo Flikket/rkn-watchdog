@@ -1,39 +1,39 @@
 Active code page: 65001
 
 Pinging 63.176.0.0 with 32 bytes of data:
-Reply from 63.176.0.0: bytes=32 time=70ms TTL=246
 Reply from 63.176.0.0: bytes=32 time=69ms TTL=246
-Reply from 63.176.0.0: bytes=32 time=71ms TTL=246
+Reply from 63.176.0.0: bytes=32 time=69ms TTL=246
+Reply from 63.176.0.0: bytes=32 time=69ms TTL=246
 Reply from 63.176.0.0: bytes=32 time=70ms TTL=246
 
 Ping statistics for 63.176.0.0:
     Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
 Approximate round trip times in milli-seconds:
-    Minimum = 69ms, Maximum = 71ms, Average = 70ms
+    Minimum = 69ms, Maximum = 70ms, Average = 69ms
 
 Active code page: 65001
 
-Pinging discord.com [162.159.135.232] with 32 bytes of data:
-Reply from 162.159.135.232: bytes=32 time=30ms TTL=54
-Reply from 162.159.135.232: bytes=32 time=31ms TTL=54
-Reply from 162.159.135.232: bytes=32 time=31ms TTL=54
-Reply from 162.159.135.232: bytes=32 time=31ms TTL=54
+Pinging discord.com [162.159.138.232] with 32 bytes of data:
+Reply from 162.159.138.232: bytes=32 time=32ms TTL=54
+Reply from 162.159.138.232: bytes=32 time=30ms TTL=54
+Reply from 162.159.138.232: bytes=32 time=30ms TTL=54
+Reply from 162.159.138.232: bytes=32 time=31ms TTL=54
 
-Ping statistics for 162.159.135.232:
+Ping statistics for 162.159.138.232:
     Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
 Approximate round trip times in milli-seconds:
-    Minimum = 30ms, Maximum = 31ms, Average = 30ms
+    Minimum = 30ms, Maximum = 32ms, Average = 30ms
 
 Active code page: 65001
 
-Pinging youtube.com [64.233.162.190] with 32 bytes of data:
-Reply from 64.233.162.190: bytes=32 time=52ms TTL=102
-Reply from 64.233.162.190: bytes=32 time=52ms TTL=102
-Reply from 64.233.162.190: bytes=32 time=52ms TTL=102
-Reply from 64.233.162.190: bytes=32 time=52ms TTL=102
+Pinging youtube.com [64.233.162.91] with 32 bytes of data:
+Reply from 64.233.162.91: bytes=32 time=56ms TTL=103
+Reply from 64.233.162.91: bytes=32 time=56ms TTL=103
+Reply from 64.233.162.91: bytes=32 time=57ms TTL=103
+Reply from 64.233.162.91: bytes=32 time=56ms TTL=103
 
-Ping statistics for 64.233.162.190:
+Ping statistics for 64.233.162.91:
     Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
 Approximate round trip times in milli-seconds:
-    Minimum = 52ms, Maximum = 52ms, Average = 52ms
+    Minimum = 56ms, Maximum = 57ms, Average = 56ms
 
