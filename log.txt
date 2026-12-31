@@ -13,22 +13,22 @@ Approximate round trip times in milli-seconds:
 
 Active code page: 65001
 
-Pinging discord.com [162.159.136.232] with 32 bytes of data:
-Reply from 162.159.136.232: bytes=32 time=55ms TTL=50
-Reply from 162.159.136.232: bytes=32 time=55ms TTL=50
-Reply from 162.159.136.232: bytes=32 time=55ms TTL=50
-Reply from 162.159.136.232: bytes=32 time=54ms TTL=50
+Pinging discord.com [162.159.138.232] with 32 bytes of data:
+Reply from 162.159.138.232: bytes=32 time=48ms TTL=51
+Reply from 162.159.138.232: bytes=32 time=48ms TTL=51
+Reply from 162.159.138.232: bytes=32 time=48ms TTL=51
+Reply from 162.159.138.232: bytes=32 time=48ms TTL=51
 
-Ping statistics for 162.159.136.232:
+Ping statistics for 162.159.138.232:
     Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
 Approximate round trip times in milli-seconds:
-    Minimum = 54ms, Maximum = 55ms, Average = 54ms
+    Minimum = 48ms, Maximum = 48ms, Average = 48ms
 
 Active code page: 65001
 
 Pinging youtube.com [142.251.150.4] with 32 bytes of data:
 Reply from 142.251.150.4: bytes=32 time=45ms TTL=114
-Reply from 142.251.150.4: bytes=32 time=46ms TTL=114
+Reply from 142.251.150.4: bytes=32 time=45ms TTL=114
 Reply from 142.251.150.4: bytes=32 time=46ms TTL=114
 Reply from 142.251.150.4: bytes=32 time=45ms TTL=114
 
